@@ -1,4 +1,4 @@
-### How to install custom items
+# Requirements
 In order to install custom items you need:
 * CustomItems folder in the games directory
 * The custom items .tscn file
