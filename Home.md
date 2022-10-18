@@ -1,1 +1,1 @@
-Welcome to the PhysicsGame-Godot wiki!
+This is the Physics Game's github wiki, here you can find instructions on how-to download and install mods, how to make them (coming later) and how to mod the game itself. If you would like to see the instructions to install a mod check here [Install Mods](https://github.com/marrow-Dev/PhysicsGame-Godot/wiki/Install-Mods)
