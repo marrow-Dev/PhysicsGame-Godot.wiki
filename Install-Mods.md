@@ -1,6 +1,6 @@
 # Requirements
 In order to install custom items you need:
-* CustomItems folder in the games directory
+* CustomItems folder in the games directory (If you do not have the folder just make a folder in the games directory called CustomItems)
 * The custom items .tscn file
 * Windows 10
 
