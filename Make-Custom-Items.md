@@ -1,4 +1,4 @@
-````# Requirements
+# Requirements
 The list below are the requirements to make your own custom items:
 * Godot 3.x
 * The .obj model you want to import
